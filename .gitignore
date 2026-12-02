@@ -159,6 +159,9 @@ ENV/
 env.bak/
 venv.bak/
 
+# Google Cloud SDK installed locally
+/leane.leclercq4@gmail.com/google-cloud-sdk/
+
 # Spyder project settings
 .spyderproject
 .spyproject
